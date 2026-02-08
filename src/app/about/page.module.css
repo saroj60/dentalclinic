@@ -1,0 +1,98 @@
+.page {
+    /* Page structure */
+}
+
+.header {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 5rem 1rem;
+    text-align: center;
+}
+
+.headerTitle {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: white;
+}
+
+.headerSubtitle {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+.sectionTitle {
+    font-size: 2rem;
+    color: var(--color-primary-dark);
+    margin-bottom: 1rem;
+}
+
+.text {
+    color: var(--color-text-secondary);
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+.storyGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+@media (min-width: 968px) {
+    .storyGrid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.storyImagePlaceholder {
+    height: 400px;
+    background-color: var(--color-background);
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    color: var(--color-text-light);
+    box-shadow: var(--shadow-md);
+}
+
+.teamSection {
+    background-color: #f8fafc;
+}
+
+.teamGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+@media (min-width: 768px) {
+    .teamGrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.statsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    text-align: center;
+}
+
+.statItem {
+    display: flex;
+    flex-direction: column;
+}
+
+.statNumber {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--color-secondary);
+}
+
+.statLabel {
+    color: var(--color-text-secondary);
+    font-weight: 500;
+}

@@ -1,0 +1,67 @@
+.card {
+    background: var(--color-surface);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    padding: 2rem;
+    border: 1px solid var(--color-background);
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.rating {
+    color: #fbbf24;
+    /* Amber-400 */
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.starFilled {
+    color: #fbbf24;
+}
+
+.starEmpty {
+    color: #d1d5db;
+}
+
+.text {
+    color: var(--color-text-main);
+    font-style: italic;
+    margin-bottom: 2rem;
+    flex-grow: 1;
+    line-height: 1.6;
+}
+
+.author {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.avatar {
+    width: 50px;
+    height: 50px;
+    background-color: var(--color-primary-light, #e0f0ff);
+    color: var(--color-primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 1.2rem;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+}
+
+.name {
+    font-weight: 600;
+    color: var(--color-primary-dark);
+}
+
+.treatment {
+    font-size: 0.85rem;
+    color: var(--color-text-light);
+}
